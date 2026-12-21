@@ -42,7 +42,7 @@ sem precisar ser advogado, contador ou jornalista.
 Não precisa instalar nada além do Python:
 
 ```bash
-git clone https://github.com/jadsonaalvees/fiscaliza-petrolina.git
+git clone https://github.com/jadsonalvespe/fiscaliza-petrolina.git
 cd fiscaliza-petrolina
 python -m fiscaliza_petrolina --help
 ```
@@ -127,7 +127,7 @@ e devem ser conferidos na fonte oficial antes de qualquer conclusão.
 
 ## 👤 Autor
 
-Feito por **Jadson Alves** ([@jadsonaalvees](https://github.com/jadsonaalvees)),
+Feito por **Jadson Alves** ([@jadsonalvespe](https://github.com/jadsonalvespe)),
 administrador de Petrolina/PE, com a convicção de que dado público só é
 público de verdade quando o cidadão consegue entender.
 
