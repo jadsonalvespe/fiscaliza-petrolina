@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fiscaliza-petrolina"
+version = "0.1.0"
+description = "Traduz atos oficiais de Petrolina/PE para linguagem simples para o cidadão."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jadson Alves" }]
+keywords = ["transparencia", "petrolina", "dados-abertos", "diario-oficial", "civic-tech"]
+dependencies = []
+
+[project.scripts]
+fiscaliza-petrolina = "fiscaliza_petrolina.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fiscaliza_petrolina*"]
